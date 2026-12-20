@@ -1,0 +1,10 @@
+{
+  "name": "quiddity-app.github.io",
+  "private": true,
+  "description": "The front page for Quiddity",
+  "license": "Apache-2.0",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  }
+}
