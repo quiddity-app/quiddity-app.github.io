@@ -11,3 +11,7 @@ app shouldn't need a toolchain to change.
   numbers or promises.
 - **British English.**
 - Pull requests only; `main` is published by `.github/workflows/pages.yml`.
+- `npm test` runs the checks in `test/` (Node's own runner, no
+  dependencies): the page declares its language, every link goes somewhere,
+  nothing is served over plain HTTP. They are also what Renovate's updates
+  are validated against, so a change that breaks the page should break a test.
