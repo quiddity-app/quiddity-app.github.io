@@ -1,8 +1,6 @@
 repos:
 - repo: https://github.com/andrewaylett/pre-commit-hooks
-  # Unreleased: the fix that stops init-hooks adding jactionlint (PR 1599). Go
-  # back to a release tag once there is one.
-  rev: 6bcbc59b6910e4291c93ae2d05cda48c9b8283b2
+  rev: v0.10.0
   hooks:
   - id: init-hooks
 - repo: https://github.com/pre-commit/pre-commit-hooks
